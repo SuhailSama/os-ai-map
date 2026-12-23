@@ -17,7 +17,7 @@ The map covers AI and digital tools that support primary care and community heal
 | Research sweep 2 (AI agents) | 5 November 2026 | 179 tools not in Carl's list, including the merged October candidates |
 | Literature and model search (code in this folder) | November 2026 | Leads from published studies and model libraries. Leads only, not yet in the map |
 
-Every tool carries a provenance tag: `carl` for Carl's list only, `agentic_sweep` for our search only, and `both` where our search independently found a tool that was also in Carl's list.
+Every tool carries a provenance tag: `carl` for Carl's list only (129), `agentic_sweep` for our search only (179), and `both` for tools in Carl's list that our research also surfaced, in the October sweep or the literature search (48).
 
 ## How we searched
 
